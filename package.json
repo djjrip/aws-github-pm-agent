@@ -1,0 +1,31 @@
+{
+  "name": "aws-github-pm-agent",
+  "version": "1.0.0",
+  "description": "An AI-powered project manager agent that monitors GitHub Actions workflows and AWS infrastructure, then generates a prioritized action report.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "agent": "ts-node src/index.ts"
+  },
+  "keywords": ["ai-agent", "github-actions", "aws", "devops", "mcp"],
+  "author": "Jayson Quindao",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.26.0",
+    "@aws-sdk/client-apprunner": "^3.600.0",
+    "@aws-sdk/client-cloudwatch": "^3.600.0",
+    "@aws-sdk/client-cost-explorer": "^3.600.0",
+    "@aws-sdk/client-rds": "^3.600.0",
+    "@octokit/rest": "^20.1.1",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.5",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
