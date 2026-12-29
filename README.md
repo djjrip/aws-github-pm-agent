@@ -143,8 +143,17 @@ The agent is designed to be modular. Additional intelligence sources can be plug
  
 ---
  
+## Need AWS/CI Monitoring Setup?
+
+Want automated GitHub Actions failure triage, CloudWatch alarm digests, or App Runner cost guardrails wired up for your team?
+
+- **Payment & Ops Reliability:** [djjrip.github.io/payment-ops.html](https://djjrip.github.io/payment-ops.html)
+- **Book Setup / Consulting:** [djjrip.github.io/hire-now.html](https://djjrip.github.io/hire-now.html)
+
+---
+
 <div align="center">
  
-Built by [Jayson Quindao](https://jaysonquindao-com.pages.dev) · Part of the [GG Loop](https://ggloop.io) Nexus Ecosystem
+Built by [Jayson Quindao](https://jaysonquindao-com.pages.dev) · Part of the [GG Loop](https://djjrip.github.io/) Nexus Ecosystem
  
 </div>
